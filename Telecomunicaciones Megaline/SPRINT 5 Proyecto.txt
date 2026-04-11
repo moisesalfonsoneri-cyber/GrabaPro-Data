@@ -1,0 +1,46 @@
+calls = pd.read_csv('/datasets/megaline_calls.csv')
+internet=pd.read_csv('/datasets/megaline_internet.csv')
+messages=pd.read_csv('/datasets/megaline_messages.csv')
+plans=pd.read_csv('/datasets/megaline_plans.csv')
+users=pd.read_csv('/datasets/megaline_users.csv')
+
+
+SPRINT 5
+
+Tendrás los datos de 500 clientes de Megaline: 
+1.¿quiénes son los clientes?
+2.¿ de dónde son? 
+3.¿qué tarifa usan? así como,
+4.la cantidad de llamadas que hicieron y los mensajes de texto que enviaron en 2018.
+
+PLAN Surf
+
+Pago mensual: $20.
+500 minutos al mes, 50 SMS y 15 GB de datos.
+Si se exceden los límites del paquete:
+1 minuto: 3 centavos.
+1 SMS: 3 centavos.
+1 GB de datos: $10.
+
+PLAN Ultimate
+
+Pago mensual: $70.
+3000 minutos al mes, 1000 SMS y 30 GB de datos.
+Si se exceden los límites del paquete:
+1 minuto: 1 centavo.
+1 SMS: 1 centavo.
+1 GB de datos: $7.
+
+Esto es lo que buscan los revisores de proyecto cuando evalúan tu proyecto:
+
+Cómo explicas los problemas identificados en los datos.
+Cómo preparas los datos para el análisis.
+Qué gráficos trazas para las distribuciones.
+Cómo interpretas los gráficos resultantes.
+Cómo calculas la desviación estándar y la varianza.
+Si formulas las hipótesis nula y alternativa.
+Qué métodos utilizas para probar tus hipótesis.
+Si interpretas los resultados de tus pruebas de hipótesis.
+Si sigues la estructura del proyecto y mantienes el código ordenado.
+Las conclusiones a las que llegas.
+Si dejas comentarios en cada paso.
